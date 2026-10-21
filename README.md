@@ -1,10 +1,12 @@
-# Akash Sasikumar
+## Akash Sasikumar
 
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-%230077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/akash-sasikumar47)
-[![Instagram](https://img.shields.io/badge/-Instagram-%23E4405F?style=flat&logo=instagram&logoColor=white)](https://instagram.com/akash__sasikumar)
+Software engineer at Bru Textiles  
+I build internal web apps for our warehouse and sales teams, and rebuild older Java systems
 
-- 👨‍💻 **Software Engineer**
-- 🧰 I work with: `React` · `Next.js` · `TypeScript` · `Java` · `Tailwind CSS` · `PostgreSQL`
-- 🏗️ Currently developing and maintaining **WHS systems** for Bru Textiles, modernizing legacy Java platforms and supporting operational workflows across multiple countries
-- 🎯 Focused on building reliable, scalable, and easy-to-use software for internal teams
-- 📫 Reach out: [akashsasikumar47@gmail.com](mailto:akashsasikumar47@gmail.com)
+<img src="https://img.shields.io/badge/Next.js-0D1117?style=flat-square&logo=nextdotjs&logoColor=white" /> <img src="https://img.shields.io/badge/React-0D1117?style=flat-square&logo=react&logoColor=white" /> <img src="https://img.shields.io/badge/TypeScript-0D1117?style=flat-square&logo=typescript&logoColor=white" /> <img src="https://img.shields.io/badge/Node.js-0D1117?style=flat-square&logo=nodedotjs&logoColor=white" /> <img src="https://img.shields.io/badge/Java-0D1117?style=flat-square&logo=openjdk&logoColor=white" /> <img src="https://img.shields.io/badge/PostgreSQL-0D1117?style=flat-square&logo=postgresql&logoColor=white" /> <img src="https://img.shields.io/badge/Supabase-0D1117?style=flat-square&logo=supabase&logoColor=white" /> <img src="https://img.shields.io/badge/Vercel-0D1117?style=flat-square&logo=vercel&logoColor=white" />
+
+<br>
+
+<a href="https://www.linkedin.com/in/YOUR-HANDLE"><img src="https://img.shields.io/badge/LinkedIn-F6F8FA?style=flat-square&logo=linkedin&logoColor=000000" height="26" /></a>
+<a href="https://www.instagram.com/YOUR-HANDLE"><img src="https://img.shields.io/badge/Instagram-F6F8FA?style=flat-square&logo=instagram&logoColor=000000" height="26" /></a>
+<a href="mailto:akashsasikumar47@gmail.com"><img src="https://img.shields.io/badge/Email-F6F8FA?style=flat-square&logo=gmail&logoColor=000000" height="26" /></a>
