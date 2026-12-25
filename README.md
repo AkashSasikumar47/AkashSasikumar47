@@ -7,6 +7,6 @@ I build internal web apps for our warehouse and sales teams, and rebuild older J
 
 <br>
 
-<a href="https://www.linkedin.com/in/YOUR-HANDLE"><img src="https://img.shields.io/badge/LinkedIn-F6F8FA?style=flat-square&logo=linkedin&logoColor=000000" height="26" /></a>
-<a href="https://www.instagram.com/YOUR-HANDLE"><img src="https://img.shields.io/badge/Instagram-F6F8FA?style=flat-square&logo=instagram&logoColor=000000" height="26" /></a>
+<a href="https://www.linkedin.com/in/akash-sasikumar47"><img src="https://img.shields.io/badge/LinkedIn-F6F8FA?style=flat-square&logo=linkedin&logoColor=000000" height="26" /></a>
+<a href="https://www.instagram.com/akash__sasikumar/"><img src="https://img.shields.io/badge/Instagram-F6F8FA?style=flat-square&logo=instagram&logoColor=000000" height="26" /></a>
 <a href="mailto:akashsasikumar47@gmail.com"><img src="https://img.shields.io/badge/Email-F6F8FA?style=flat-square&logo=gmail&logoColor=000000" height="26" /></a>
